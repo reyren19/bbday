@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Some Pictures</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Pacifico&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="decor-page">
+    <main class="card content-card">
+      <h1 class="title-script">How I see You (Click on the pictures to see why)</h1>
+
+      <section class="collage-grid" aria-label="Photo collage">
+        <button class="photo-tile" data-caption="Balloons! I remember being so jolly and happy as a kid when I got balloons at a birthday party I was invited to. When I am around you, you bring that kid out in me again.">
+          <img src="assets/images/p1.jpg" alt="Memory 1" />
+        </button>
+        <button class="photo-tile" data-caption="Music! Do i even need to explain? Your voice, music to my ears. Fun fact my spotify listening time dropped to 1000s when we used to talk alll day on call ever since you moved back its back up in 2500s again LOL">
+          <img src="assets/images/p2.jpg" alt="Memory 2" />
+        </button>
+        <button class="photo-tile" data-caption="Colors! Because you bring color to my often monochrome and dull life.">
+          <img src="assets/images/p3.jpg" alt="Memory 3" />
+        </button>
+        <button class="photo-tile" data-caption="Coffffeeeee! The way 200 mg of caffeine wakes me up in the morning, you used to do that when you would call me here once you went out on walks with Beni.">
+          <img src="assets/images/p4.jpg" alt="Memory 4" />
+        </button>
+        <button class="photo-tile" data-caption="Autos! We spent mosttt of our time together in Autos and cabs and just being there sitting with you even when we didnt have anything to say was the most comforting silence ever.">
+          <img src="assets/images/p5.jpg" alt="Memory 5" />
+        </button>
+        <button class="photo-tile" data-caption="Reflections! Because you are like a mirror to me, reflecting the vision of the man I want to be for you.">
+          <img src="assets/images/p6.jpg" alt="Memory 6" />
+        </button>
+        <button class="photo-tile" data-caption="Sunsets! Hey they are beautiful but you more.">
+          <img src="assets/images/p7.jpg" alt="Memory 7" />
+        </button>
+        <button class="photo-tile" data-caption="Fireworks! Because you are the brightest thing out there when its dark and cloudy in the night sky.">
+          <img src="assets/images/p8.jpg" alt="Memory 8" />
+        </button>
+        <button class="photo-tile" data-caption="Art! From hearing your perspective on it to planning the art museum date (which we never got to do btw) I have come a long way with my perspective of it. But to me, the biggest work of art is you and I worship the artist who put you into my life.">
+          <img src="assets/images/p9.jpg" alt="Memory 9" />
+        </button>
+      </section>
+
+      <a class="back-link" href="welcome.html">Back to Welcome Page</a>
+    </main>
+
+    <div id="pictureModal" class="modal hidden" role="dialog" aria-modal="true">
+      <div class="modal-content">
+        <h2 class="title-script modal-title">Why this reminds me of you</h2>
+        <p id="modalText" class="body-text"></p>
+        <button id="closeModalBtn" class="close-btn">Close</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
